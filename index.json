@@ -7,7 +7,7 @@
       "description": "MONAI Bundle のセグメンテーションモデルを Google Colab などの外部 GPU で実行し、ラベルを ROI マネージャに表示して DICOM SEG として保存します。研究用で、診断機器ではありません。",
       "category": "ai",
       "signerKeyId": "98EA7C6BA2D50118",
-      "minGraphy": "0.4.0"
+      "minGraphy": "0.10.0"
     },
     {
       "id": "gemini-findings",
@@ -44,6 +44,24 @@
       "category": "analysis",
       "signerKeyId": "98EA7C6BA2D50118",
       "minGraphy": "0.3.2"
+    },
+    {
+      "id": "vis-ai-orchestrator",
+      "name": "AI オーケストレータ",
+      "repo": "tatsunidas/graphy-next-plugin-ai-orchestrator",
+      "description": "AI モデルのプラグイン（MONAI など）を「肺葉」のような機能名で束ね、解析プラグインがどのモデルが答えるかを知らずに頼めるようにします。研究用で、診断機器ではありません。",
+      "category": "ai",
+      "signerKeyId": "98EA7C6BA2D50118",
+      "minGraphy": "0.10.0"
+    },
+    {
+      "id": "vis-lung-density",
+      "name": "肺野 低吸収域解析 (CT)",
+      "repo": "tatsunidas/graphy-next-plugin-lung-density",
+      "description": "胸部 CT で肺・肺葉の低吸収域（気腫）の割合、パーセンタイル濃度、容積を計測します。肺葉は AI オーケストレータ経由の MONAI、外部計算機の TotalSegmentator などから選べます。研究用で、診断機器ではありません。",
+      "category": "analysis",
+      "signerKeyId": "98EA7C6BA2D50118",
+      "minGraphy": "0.10.0"
     }
   ]
 }
