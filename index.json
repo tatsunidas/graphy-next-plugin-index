@@ -62,6 +62,15 @@
       "category": "analysis",
       "signerKeyId": "98EA7C6BA2D50118",
       "minGraphy": "0.10.0"
+    },
+    {
+      "id": "vis-ich-ct",
+      "name": "脳出血 CT / ICH Segmentation",
+      "repo": "tatsunidas/graphy-next-plugin-ich-ct",
+      "description": "非造影頭部 CT の脳内出血・脳室内出血・血腫周囲浮腫を、公開モデル（IIPS nnU-Net、Wu ら 2026）で Google Colab などの GPU を使って分割し、体積を測って DICOM SEG・SR・CSV で保存します。モデルは同梱せず、非営利の研究向けです。研究用で、診断機器ではありません。",
+      "category": "ai",
+      "signerKeyId": "98EA7C6BA2D50118",
+      "minGraphy": "0.11.1"
     }
   ]
 }
